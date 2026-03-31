@@ -64,3 +64,64 @@ footer {
     color: white;
     margin-top: 2rem;
 }
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+.btn-dark {
+  border-radius: 8px;
+}
+
+.form-control {
+  border-radius: 8px;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background: #0a3d62;
+    padding: 15px;
+}
+
+.navbar a {
+    color: white;
+    margin-right: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.job-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.job-box {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.btn {
+    display: inline-block;
+    background: #0a3d62;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.homelink{
+    margin-left: 20px;
+    margin-right: 20px;
+}
